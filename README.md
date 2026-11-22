@@ -29,7 +29,7 @@ hi, i'm Akshita 🌷 a **B.Tech Computer Science (AI/ML) student** from Punjab, 
 ```python
 class Akshita:
     role      = "B.Tech CSE student · AI/ML & full-stack developer"
-    building  = ["Love Guru 💗", "StudyForge AI 📚", "Astronoma ✨"]
+    building  = ["Love Guru 💗", "StudyForge AI 📚", "Astronoma ✨", "Universe Buddy 🌙"]
     ai_stack  = ["Gemini", "Groq", "RAG", "scikit-learn"]
     web_stack = ["React", "Next.js", "TypeScript", "FastAPI", "Node.js"]
     values    = ["working software", "honest docs", "beautiful UX"]
@@ -91,6 +91,21 @@ class Akshita:
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🌙 [Universe Buddy](https://github.com/akshita-sharda/Mental-health-buddy) <sub>· mental health buddy</sub>
+**A private, stateless wellbeing companion.** An expressive 3D creature changes its face with the feeling in what you write, and a small set of calm tools is always one tap away.
+
+- 🫧 Breathing the creature breathes along with, grounding, body scan, "put it down" and a sleep timer
+- 🛡 On-device crisis handling in English, Hinglish and Hindi, verified India helplines (Tele-MANAS 14416, 112, 181, 1098) and a trusted contact saved only on your device
+- 🔒 No accounts and no saved chats. Optional live AI only with your consent each visit
+- ✅ **39 unit tests**, strict TypeScript, reduced-motion support
+
+`React 19` `TypeScript` `Three.js` `Framer Motion` `FastAPI` `Zustand`
+
+</td>
+</tr>
 </table>
 
 <details>
@@ -100,7 +115,6 @@ class Akshita:
 | Project | What it is | Status |
 | --- | --- | --- |
 | [StudyForge AI · v1](https://github.com/akshita-sharda/StudyForge_AI) | The first StudyForge architecture: JWT auth, PostgreSQL + pgvector, Docker Compose | 🗄 Archived |
-| [Mental Health Buddy](https://github.com/akshita-sharda/Mental-health-buddy) | Wellbeing companion with a customisable 3D character, breathing and grounding exercises (React · TypeScript) | 🚧 Building |
 | [Credit Card Fraud Detector](https://github.com/akshita-sharda/Creditcard-Fraud-detector) | Imbalanced-classification ML pipeline focused on fraud recall (scikit-learn · imbalanced-learn) | 🗺 Planned |
 | [Stock Market Prediction](https://github.com/akshita-sharda/Stock-Market-Prediction) | Time-series forecasting experiments with transparent baselines | 🗺 Planned |
 | [Attendance Management System](https://github.com/akshita-sharda/attendance-management-system) | Role-based attendance tracking and reporting | 🗺 Planned |
