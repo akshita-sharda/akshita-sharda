@@ -1,42 +1,44 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1325,50:4b2e83,100:8e75b2&height=200&section=header&text=Akshita%20Sharda&fontSize=56&fontColor=f5efe6&fontAlignY=38&desc=AI%20%2F%20ML%20%C2%B7%20Full-Stack%20%C2%B7%20Product%20Builder&descAlignY=58&descSize=18" width="100%" alt="Akshita Sharda">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc2d4,50:ff8fab,100:ffb3c6&height=210&section=header&text=Akshita%20Sharda&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=coder%20girl%20%C2%B7%20AI%20%2F%20ML%20%C2%B7%20full-stack%20%C2%B7%20product%20builder&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Akshita Sharda">
 
 <a href="https://github.com/akshita-sharda">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3200&pause=900&color=8E75B2&center=true&vCenter=true&width=640&lines=I+build+AI-powered+products+people+actually+enjoy+using.;RAG+%C2%B7+LLM+apps+%C2%B7+Next.js+%2B+FastAPI;Creator+of+StudyForge+AI+%26+Astronoma+%E2%9C%A8" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=D6336C&center=true&vCenter=true&width=680&lines=hey+bestie%2C+i+build+AI+apps+people+actually+love+%F0%9F%8C%B8;RAG+%C2%B7+LLM+apps+%C2%B7+React+%2B+FastAPI+%F0%9F%92%BB;cute+UI+%2B+clean+code+%2B+tested+backends+%E2%9C%A8;currently+building%3A+Love+Guru+%F0%9F%92%97" alt="Typing intro">
 </a>
 
 <p>
-  <a href="mailto:akshitasharda20@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-8E75B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/akshita-sharda?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-1a1325?style=for-the-badge&logo=github&logoColor=white" alt="Projects"></a>
+  <a href="mailto:akshitasharda20@gmail.com"><img src="https://img.shields.io/badge/Say_hello-FF8FAB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/akshita-sharda?tab=repositories"><img src="https://img.shields.io/badge/My_projects-D6336C?style=for-the-badge&logo=github&logoColor=white" alt="Projects"></a>
+  <img src="https://img.shields.io/badge/B.Tech_CSE-AI%2FML-FFC2D4?style=for-the-badge&labelColor=FF8FAB" alt="B.Tech CSE AI/ML">
 </p>
 
 </div>
 
 ---
 
-## 👩‍💻 About me
+## 🎀 About me
 
-I'm a **B.Tech Computer Science student** who loves turning ideas into **polished, working products**, from AI study companions to celestial astrology platforms.
+hi, i'm Akshita 🌷 a **B.Tech Computer Science (AI/ML) student** from Punjab, India, who loves turning ideas into **pretty, working products**: AI study companions, astrology platforms and dating coaches.
 
-- 🧠 I build **LLM-powered apps** that stay grounded in real data: retrieval-augmented answers, cited sources, honest limits
-- 🛠 I work **end to end**: database schema → API → tested backend → a UI that feels designed rather than default
-- 🎨 I care about **craft**: thoughtful UX, dark mode, motion, accessibility and clear documentation
-- 🌱 Currently going deeper into **reliable LLM systems, ML model evaluation and production-grade APIs**
+- 🧠 I build **LLM apps that stay grounded in real data**: retrieval, cited sources, honest limits
+- 🛠 I work **end to end**: database → API → tested backend → a UI that feels designed, not default
+- 🎨 I care about **craft**: soft UX, dark mode, motion, accessibility, clear docs
+- 🌱 Leveling up in **reliable LLM systems, model evaluation and production-ready APIs**
+- 💌 Open to **internships, collabs and hackathons**
 
 ```python
-akshita = {
-    "role":      "B.Tech CSE student · AI/ML & full-stack developer",
-    "building":  ["StudyForge AI", "Astronoma"],
-    "ai_stack":  ["Gemini", "Groq", "RAG", "scikit-learn"],
-    "web_stack": ["Next.js", "React", "TypeScript", "FastAPI", "Node.js"],
-    "values":    ["working software", "honest documentation", "beautiful UX"],
-}
+class Akshita:
+    role      = "B.Tech CSE student · AI/ML & full-stack developer"
+    building  = ["Love Guru 💗", "StudyForge AI 📚", "Astronoma ✨"]
+    ai_stack  = ["Gemini", "Groq", "RAG", "scikit-learn"]
+    web_stack = ["React", "Next.js", "TypeScript", "FastAPI", "Node.js"]
+    values    = ["working software", "honest docs", "beautiful UX"]
+    fuel      = "chai ☕ + curiosity"
 ```
 
 ---
 
-## 🚀 Featured projects
+## 🌸 Featured projects
 
 <table>
 <tr>
@@ -75,6 +77,20 @@ akshita = {
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 💗 [Love Guru](https://github.com/akshita-sharda/Ember-Dating_coach) <sub>· newest</sub>
+**An AI dating coach that *teaches* instead of handing you a line.** Short lessons on what to talk about, what to avoid and how to read signals, for every gender and age. Pick a coach (Sunny, Sage or Rio), chat by text or by **opt-in voice**, and watch their illustrated portrait react to the conversation. Comes with a pull-cord light/dark switch 🪔
+
+- 🎓 9 guided lessons with practice moments and feedback, plus rizz replies, chat decoder, practice chat and profile glow-up tools
+- 🛡 Free-first AI (Gemini, local Ollama or an offline fallback), safety checks, 18+ gate, nothing stored on a server
+- ✅ **46 backend tests**, React + Vite frontend with no UI libraries
+
+`React 19` `Vite` `FastAPI` `Pydantic` `Gemini` `Ollama` `Web Speech API`
+
+</td>
+</tr>
 </table>
 
 <details>
@@ -83,8 +99,8 @@ akshita = {
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [StudyForge AI · v1](https://github.com/akshita-sharda/StudyForge_AI) | The first StudyForge architecture: JWT auth, PostgreSQL + pgvector, Docker Compose | 🗄 Archived prototype |
-| [Mental Health Buddy](https://github.com/akshita-sharda/Mental-health-buddy) | Wellbeing companion with a customisable 3D character, breathing and grounding exercises (React · TypeScript) | 🚧 In progress |
+| [StudyForge AI · v1](https://github.com/akshita-sharda/StudyForge_AI) | The first StudyForge architecture: JWT auth, PostgreSQL + pgvector, Docker Compose | 🗄 Archived |
+| [Mental Health Buddy](https://github.com/akshita-sharda/Mental-health-buddy) | Wellbeing companion with a customisable 3D character, breathing and grounding exercises (React · TypeScript) | 🚧 Building |
 | [Credit Card Fraud Detector](https://github.com/akshita-sharda/Creditcard-Fraud-detector) | Imbalanced-classification ML pipeline focused on fraud recall (scikit-learn · imbalanced-learn) | 🗺 Planned |
 | [Stock Market Prediction](https://github.com/akshita-sharda/Stock-Market-Prediction) | Time-series forecasting experiments with transparent baselines | 🗺 Planned |
 | [Attendance Management System](https://github.com/akshita-sharda/attendance-management-system) | Role-based attendance tracking and reporting | 🗺 Planned |
@@ -93,30 +109,32 @@ akshita = {
 
 ---
 
-## 🧰 Tech stack
+---
+
+## 🧁 Tech stack
 
 <p align="center">
   <b>Languages</b><br><br>
-  <img src="https://skillicons.dev/icons?i=python,ts,js,html,css&theme=dark" alt="Languages">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,html,css&theme=light" alt="Languages">
 </p>
 <p align="center">
   <b>Frontend</b><br><br>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind&theme=dark" alt="Frontend">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,vite,tailwind&theme=light" alt="Frontend">
 </p>
 <p align="center">
   <b>Backend & data</b><br><br>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,sqlite,docker&theme=dark" alt="Backend and data">
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,sqlite,docker&theme=light" alt="Backend and data">
 </p>
 <p align="center">
   <b>AI / ML & tools</b><br><br>
-  <img src="https://skillicons.dev/icons?i=sklearn,git,github,githubactions,vscode&theme=dark" alt="AI and tools">
+  <img src="https://skillicons.dev/icons?i=sklearn,git,github,githubactions,vscode&theme=light" alt="AI and tools">
   &nbsp;
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" height="48">
+  <img src="https://img.shields.io/badge/Google_Gemini-FF8FAB?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" height="48">
 </p>
 
 ---
 
-## 🏆 What I bring
+## 💅 What I bring
 
 <table>
 <tr>
@@ -129,14 +147,25 @@ akshita = {
 
 ---
 
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=akshita-sharda&show_icons=true&hide_border=true&bg_color=FFF0F5&title_color=D6336C&text_color=5C3A4A&icon_color=FF8FAB&ring_color=FF8FAB&border_radius=16" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshita-sharda&layout=compact&hide_border=true&bg_color=FFF0F5&title_color=D6336C&text_color=5C3A4A&border_radius=16" alt="Top languages">
+</p>
+
+---
+
 <div align="center">
 
-### 🤝 Let's connect
+### 💌 Let's connect
 
 I'm open to **internships, collaborations and hackathons** in AI/ML and full-stack development.
 
-<a href="mailto:akshitasharda20@gmail.com"><img src="https://img.shields.io/badge/akshitasharda20@gmail.com-1a1325?style=flat-square&logo=gmail&logoColor=white" alt="Email address"></a>
+<a href="mailto:akshitasharda20@gmail.com"><img src="https://img.shields.io/badge/akshitasharda20@gmail.com-FF8FAB?style=flat-square&logo=gmail&logoColor=white" alt="Email address"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8e75b2,50:4b2e83,100:1a1325&height=110&section=footer" width="100%" alt="">
+<sub>made with care, chai and a lot of console.log 🌷</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb3c6,50:ff8fab,100:ffc2d4&height=110&section=footer" width="100%" alt="">
 
 </div>
