@@ -42,6 +42,24 @@ class Akshita:
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+<a href="https://github.com/akshita-sharda/Ember-Dating_coach">
+  <img src="https://raw.githubusercontent.com/akshita-sharda/Ember-Dating_coach/main/docs/screenshots/landing.jpg" alt="Love Guru, an AI dating coach" width="100%">
+</a>
+
+### 💗 [Love Guru](https://github.com/akshita-sharda/Ember-Dating_coach) <sub>· newest</sub>
+**An AI dating coach that *teaches* instead of handing you a line.** Short lessons on what to talk about, what to avoid and how to read signals, for every gender and age. Pick a coach (Sunny, Sage or Rio), chat by text or by **opt-in voice**, and watch their illustrated portrait react to the conversation. Comes with a pull-cord light/dark switch 🪔
+
+- 🎓 9 guided lessons with practice moments and feedback, plus rizz replies, chat decoder, practice chat and profile glow-up tools
+- 🛡 Free-first AI (Gemini, local Ollama or an offline fallback), safety checks, 18+ gate, nothing stored on a server
+- ✅ **46 backend tests**, React + Vite frontend with no UI libraries
+
+`React 19` `Vite` `FastAPI` `Pydantic` `Gemini` `Ollama` `Web Speech API`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/akshita-sharda/STUDYFORGE-AI-">
@@ -74,20 +92,6 @@ class Akshita:
 - ✅ **20 backend tests**, zero-framework frontend, reduced-motion support
 
 `JavaScript` `Node.js` `Gemini` `Astronomy Engine` `Luxon` `SQLite`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 💗 [Love Guru](https://github.com/akshita-sharda/Ember-Dating_coach) <sub>· newest</sub>
-**An AI dating coach that *teaches* instead of handing you a line.** Short lessons on what to talk about, what to avoid and how to read signals, for every gender and age. Pick a coach (Sunny, Sage or Rio), chat by text or by **opt-in voice**, and watch their illustrated portrait react to the conversation. Comes with a pull-cord light/dark switch 🪔
-
-- 🎓 9 guided lessons with practice moments and feedback, plus rizz replies, chat decoder, practice chat and profile glow-up tools
-- 🛡 Free-first AI (Gemini, local Ollama or an offline fallback), safety checks, 18+ gate, nothing stored on a server
-- ✅ **46 backend tests**, React + Vite frontend with no UI libraries
-
-`React 19` `Vite` `FastAPI` `Pydantic` `Gemini` `Ollama` `Web Speech API`
 
 </td>
 </tr>
