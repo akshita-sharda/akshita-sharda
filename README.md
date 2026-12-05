@@ -98,6 +98,10 @@ class Akshita:
 <tr>
 <td colspan="2" valign="top">
 
+<a href="https://github.com/akshita-sharda/Mental-health-buddy">
+  <img src="https://raw.githubusercontent.com/akshita-sharda/Mental-health-buddy/main/docs/screenshots/home.jpg" alt="Universe Buddy, a private wellbeing companion" width="100%">
+</a>
+
 ### 🌙 [Universe Buddy](https://github.com/akshita-sharda/Mental-health-buddy) <sub>· mental health buddy</sub>
 **A private, stateless wellbeing companion.** An expressive 3D creature changes its face with the feeling in what you write, and a small set of calm tools is always one tap away.
 
@@ -119,7 +123,7 @@ class Akshita:
 | Project | What it is | Status |
 | --- | --- | --- |
 | [StudyForge AI · v1](https://github.com/akshita-sharda/StudyForge_AI) | The first StudyForge architecture: JWT auth, PostgreSQL + pgvector, Docker Compose | 🗄 Archived |
-| [Credit Card Fraud Detector](https://github.com/akshita-sharda/Creditcard-Fraud-detector) | Imbalanced-classification ML pipeline focused on fraud recall (scikit-learn · imbalanced-learn) | 🗺 Planned |
+| [Credit Card Fraud Detector](https://github.com/akshita-sharda/Creditcard-Fraud-detector) | Fraud detection on 284k real transactions (0.17% fraud): baselines vs gradient boosting, PR-AUC 0.85, honest confidence intervals, Streamlit demo, 16 tests (scikit-learn · imbalanced-learn) | ✅ Built |
 | [Stock Market Prediction](https://github.com/akshita-sharda/Stock-Market-Prediction) | Time-series forecasting experiments with transparent baselines | 🗺 Planned |
 | [Attendance Management System](https://github.com/akshita-sharda/attendance-management-system) | Role-based attendance tracking and reporting | 🗺 Planned |
 
