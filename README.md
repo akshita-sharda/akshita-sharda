@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc2d4,50:ff8fab,100:ffb3c6&height=210&section=header&text=Akshita%20Sharda&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=coder%20girl%20%C2%B7%20AI%20%2F%20ML%20%C2%B7%20full-stack%20%C2%B7%20product%20builder&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Akshita Sharda">
 
 <a href="https://github.com/akshita-sharda">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=D6336C&center=true&vCenter=true&width=680&lines=hey+bestie%2C+i+build+AI+apps+people+actually+love+%F0%9F%8C%B8;RAG+%C2%B7+LLM+apps+%C2%B7+React+%2B+FastAPI+%F0%9F%92%BB;cute+UI+%2B+clean+code+%2B+tested+backends+%E2%9C%A8;currently+building%3A+Love+Guru+%F0%9F%92%97" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=D6336C&center=true&vCenter=true&width=680&lines=i+build+AI+apps+people+actually+love+%F0%9F%8C%B8;RAG+%C2%B7+LLM+apps+%C2%B7+React+%2B+FastAPI+%F0%9F%92%BB;cute+UI+%2B+clean+code+%2B+tested+backends+%E2%9C%A8;currently+building%3A+Love+Guru+%F0%9F%92%97" alt="Typing intro">
 </a>
 
 <p>
@@ -124,8 +124,6 @@ class Akshita:
 | [Attendance Management System](https://github.com/akshita-sharda/attendance-management-system) | Role-based attendance tracking and reporting | 🗺 Planned |
 
 </details>
-
----
 
 ---
 
