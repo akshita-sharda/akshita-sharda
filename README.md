@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc2d4,50:ff8fab,100:ffb3c6&height=210&section=header&text=Akshita%20Sharda&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=coder%20girl%20%C2%B7%20AI%20%2F%20ML%20%C2%B7%20full-stack%20%C2%B7%20product%20builder&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Akshita Sharda">
 
 <a href="https://github.com/akshita-sharda">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=D6336C&center=true&vCenter=true&width=680&lines=hey+bestie%2C+i+build+AI+apps+people+actually+love+%F0%9F%8C%B8;RAG+%C2%B7+LLM+apps+%C2%B7+React+%2B+FastAPI+%F0%9F%92%BB;cute+UI+%2B+clean+code+%2B+tested+backends+%E2%9C%A8;currently+building%3A+Love+Guru+%F0%9F%92%97" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=D6336C&center=true&vCenter=true&width=680&lines=i+build+AI+apps+people+actually+love+%F0%9F%8C%B8;RAG+%C2%B7+LLM+apps+%C2%B7+React+%2B+FastAPI+%F0%9F%92%BB;cute+UI+%2B+clean+code+%2B+tested+backends+%E2%9C%A8;currently+building%3A+Love+Guru+%F0%9F%92%97" alt="Typing intro">
 </a>
 
 <p>
@@ -98,6 +98,10 @@ class Akshita:
 <tr>
 <td colspan="2" valign="top">
 
+<a href="https://github.com/akshita-sharda/Mental-health-buddy">
+  <img src="https://raw.githubusercontent.com/akshita-sharda/Mental-health-buddy/main/docs/screenshots/home.jpg" alt="Universe Buddy, a private wellbeing companion" width="100%">
+</a>
+
 ### 🌙 [Universe Buddy](https://github.com/akshita-sharda/Mental-health-buddy) <sub>· mental health buddy</sub>
 **A private, stateless wellbeing companion.** An expressive 3D creature changes its face with the feeling in what you write, and a small set of calm tools is always one tap away.
 
@@ -119,13 +123,11 @@ class Akshita:
 | Project | What it is | Status |
 | --- | --- | --- |
 | [StudyForge AI · v1](https://github.com/akshita-sharda/StudyForge_AI) | The first StudyForge architecture: JWT auth, PostgreSQL + pgvector, Docker Compose | 🗄 Archived |
-| [Credit Card Fraud Detector](https://github.com/akshita-sharda/Creditcard-Fraud-detector) | Imbalanced-classification ML pipeline focused on fraud recall (scikit-learn · imbalanced-learn) | 🗺 Planned |
+| [Credit Card Fraud Detector](https://github.com/akshita-sharda/Creditcard-Fraud-detector) | Fraud detection on 284k real transactions (0.17% fraud): baselines vs gradient boosting, PR-AUC 0.85, honest confidence intervals, Streamlit demo, 16 tests (scikit-learn · imbalanced-learn) | ✅ Built |
 | [Stock Market Prediction](https://github.com/akshita-sharda/Stock-Market-Prediction) | Time-series forecasting experiments with transparent baselines | 🗺 Planned |
 | [Attendance Management System](https://github.com/akshita-sharda/attendance-management-system) | Role-based attendance tracking and reporting | 🗺 Planned |
 
 </details>
-
----
 
 ---
 
